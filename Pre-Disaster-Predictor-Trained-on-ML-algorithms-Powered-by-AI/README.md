@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Flask](https://img.shields.io/badge/Flask-2.0+-green.svg)](https://flask.palletsprojects.com/)
 [![Machine Learning](https://img.shields.io/badge/ML-Scikit--Learn-orange.svg)](https://scikit-learn.org/)
-[![AI](https://img.shields.io/badge/AI-OpenRouter-purple.svg)](https://openrouter.ai/)
+[![AI](https://img.shields.io/badge/AI-NVIDIA-purple.svg)](https://build.nvidia.com/nvidia)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > An advanced AI-driven platform that predicts multiple disaster risks, provides real-time evacuation routing, AI-powered chatbot assistance, and trip anomaly detection to save lives during emergencies.
